@@ -48,7 +48,32 @@ Verdicta follows a Retrieval-Augmented Generation (RAG) pipeline:
 | OCR | Tesseract |
 | Testing | Pytest |
 
+## 📁 Project Structure
 
+```text
+verdicta/
+├── app/
+│   ├── api/
+│   ├── core/
+│   ├── db/
+│   ├── schemas/
+│   ├── ingestion/
+│   ├── retrieval/
+│   ├── generation/
+│   ├── verification/
+│   ├── services/
+│   └── main.py
+├── data/
+│   ├── raw/
+│   └── processed/
+├── scripts/
+├── tests/
+├── docs/
+├── .env.example
+├── .gitignore
+├── pyproject.toml
+└── README.md
+```
 
 ## 🚧 Development Status
 
