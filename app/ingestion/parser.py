@@ -6,6 +6,7 @@ PAGE_NUM = re.compile(r"^\d{1,4}$")
 RUNNING = re.compile(r"^(SUPREME COURT REPORTS|\[\d{4}\]\s*\d+\s*S\.C\.R\..*)$", re.I)
 PARA = re.compile(r"^[ \t]*(\d{1,3})\.[ \t]+(?=\S)", re.M)
 NUMBERED_LINE = re.compile(r"^\d{1,3}\.")
+FOOTNOTE = re.compile(r"^\d{1,2}\s+[“\"‘]")
 TAIL = re.compile(r"Headnotes prepared by", re.I)
 MAX_GAP = 3  # tolerate up to 2 missing paragraph numbers in a row
 
@@ -17,7 +18,7 @@ def clean(text: str) -> str:
     keep = []
     for line in text.splitlines():
         s = line.strip()
-        if MARGIN.match(s) or PAGE_NUM.match(s) or RUNNING.match(s) or s in repeated:
+        if MARGIN.match(s) or PAGE_NUM.match(s) or RUNNING.match(s) or s in repeated or FOOTNOTE.match(s):
             continue
         keep.append(line)
     return "\n".join(keep)
