@@ -18,6 +18,7 @@ dependencies = [
     "pymupdf>=2.2",
     "python-dotenv>=1.2.4",
     "python-multipart>=0.0.34",
+    "sentence-transformers>=6.3.0",
     "uvicorn[standard]>=0.57.0",
 ]
 
