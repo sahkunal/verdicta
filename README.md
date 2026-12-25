@@ -1,6 +1,6 @@
-# Verdicta ⚖️
+# Verdicta ⚖️ 
 
-### Indian Legal Intelligence & Research Engine
+### Indian Legal Intelligence & Research Engine 
 
 **Every answer. Every source. Traceable.**
 
